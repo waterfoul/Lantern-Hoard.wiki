@@ -93,4 +93,3 @@ Components and containers together where it makes sense
 
 # AI Cards (mood)
   - Persistant action/trigger
-  github
